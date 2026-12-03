@@ -1,24 +1,24 @@
-ok   Ambu [successfactors]  listed=152 matched=0
+ok   Ambu [successfactors]  listed=154 matched=0
 ok   Lundbeck [successfactors]  listed=10 matched=0
-ok   Novo Nordisk [successfactors]  listed=5 matched=0
+ok   Novo Nordisk [successfactors]  listed=3 matched=0
 ok   Wärtsilä [successfactors]  listed=11 matched=0
 ok   Demant [successfactors]  listed=7 matched=0
-ok   Ericsson [eightfold]  listed=4 matched=0
-ok   Nordea [nordea]  listed=8 matched=0
+ok   Ericsson [eightfold]  listed=5 matched=0
+ok   Nordea [nordea]  listed=6 matched=0
 ok   Søstrene Grene [successfactors]  listed=0 matched=0
 ok   Bygma [successfactors]  listed=10 matched=0
-ok   Bertelsmann [successfactors]  listed=45 matched=0
-ok   Ricoh Europe [phenom]  listed=96 matched=0
+ok   Bertelsmann [successfactors]  listed=44 matched=0
+ok   Ricoh Europe [phenom]  listed=95 matched=0
 ok   ZF Lifetec [strapi_zf]  listed=1 matched=0
-ok   KPMG Danmark [hrmanager]  listed=9 matched=0
+ok   KPMG Danmark [hrmanager]  listed=7 matched=0
 ok   KPMG Finland [oracle]  listed=0 matched=0
 ok   KPMG Sverige [jobylon]  listed=9 matched=0
 ok   KPMG Tyskland [successfactors]  listed=369 matched=1
 ok   KPMG UK [successfactors]  listed=6 matched=0
-ok   DSV [successfactors]  listed=33 matched=0
-ok   Coloplast [successfactors]  listed=241 matched=0
-ok   Givaudan [phenom]  listed=346 matched=0
-ok   Swiss Re [successfactors]  listed=221 matched=0
+ok   DSV [successfactors]  listed=31 matched=0
+ok   Coloplast [successfactors]  listed=239 matched=0
+ok   Givaudan [phenom]  listed=344 matched=0
+ok   Swiss Re [successfactors]  listed=226 matched=0
 ok   Munich Re [radancy_sitemap]  listed=0 matched=0
 ikke dækket  KPMG – Schweiz (jobs.kpmg.ch): robots.txt forbyder al automatisk adgang (User-agent * / Disallow /)
 22 kilder kørt, 22 ok; 3 job i alt, 1 aktive
