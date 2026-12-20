@@ -1,4 +1,4 @@
-ok   Ambu [successfactors]  listed=176 matched=0
+ok   Ambu [successfactors]  listed=175 matched=0
 ok   Lundbeck [successfactors]  listed=11 matched=0
 ok   Novo Nordisk [successfactors]  listed=2 matched=0
 ok   Wärtsilä [successfactors]  listed=2 matched=0
@@ -16,8 +16,8 @@ ok   KPMG Sverige [jobylon]  listed=6 matched=0
 ok   KPMG Tyskland [successfactors]  listed=363 matched=1
 ok   KPMG UK [successfactors]  listed=4 matched=0
 ok   DSV [successfactors]  listed=32 matched=0
-ok   Coloplast [successfactors]  listed=243 matched=0
-ok   Givaudan [phenom]  listed=319 matched=0
+ok   Coloplast [successfactors]  listed=240 matched=0
+ok   Givaudan [phenom]  listed=318 matched=0
 ok   Swiss Re [successfactors]  listed=197 matched=0
 ok   Munich Re [radancy_sitemap]  listed=0 matched=0
 ikke dækket  KPMG – Schweiz (jobs.kpmg.ch): robots.txt forbyder al automatisk adgang (User-agent * / Disallow /)
