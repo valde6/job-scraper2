@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-25T11:33:17+00:00",
+ "generated_at": "2026-12-26T11:00:26+00:00",
  "keywords": [
   "SuccessFactors",
   "HRIS"
@@ -26,7 +26,7 @@
    ],
    "posted": null,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true,
    "date_basis": "baseline",
    "source": "successfactors"
@@ -43,7 +43,7 @@
    ],
    "posted": "2026-10-15",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true,
    "date_basis": "posted",
    "source": "radancy_sitemap"
@@ -92,9 +92,9 @@
    "listed": 167,
    "matched": 0,
    "error": null,
-   "seconds": 2.4,
+   "seconds": 2.2,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "Lundbeck",
@@ -104,9 +104,9 @@
    "listed": 12,
    "matched": 0,
    "error": null,
-   "seconds": 2.5,
+   "seconds": 2.3,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "Novo Nordisk",
@@ -116,21 +116,21 @@
    "listed": 2,
    "matched": 0,
    "error": null,
-   "seconds": 2.7,
+   "seconds": 2.4,
    "allow_empty": true,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "Wärtsilä",
    "label": null,
    "type": "successfactors",
    "ok": true,
-   "listed": 1,
+   "listed": 10,
    "matched": 0,
    "error": null,
-   "seconds": 2.6,
+   "seconds": 2.3,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "Demant",
@@ -140,21 +140,21 @@
    "listed": 7,
    "matched": 0,
    "error": null,
-   "seconds": 5.6,
+   "seconds": 5.4,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "Ericsson",
    "label": null,
    "type": "eightfold",
    "ok": true,
-   "listed": 4,
+   "listed": 3,
    "matched": 0,
    "error": null,
-   "seconds": 2.4,
+   "seconds": 2.3,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "Nordea",
@@ -166,7 +166,7 @@
    "error": null,
    "seconds": 3.0,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "Søstrene Grene",
@@ -178,7 +178,7 @@
    "error": null,
    "seconds": 2.6,
    "allow_empty": true,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "Bygma",
@@ -188,9 +188,9 @@
    "listed": 10,
    "matched": 0,
    "error": null,
-   "seconds": 3.6,
+   "seconds": 3.5,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "Bertelsmann",
@@ -200,21 +200,21 @@
    "listed": 46,
    "matched": 0,
    "error": null,
-   "seconds": 3.8,
+   "seconds": 3.4,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "Ricoh Europe",
    "label": null,
    "type": "phenom",
    "ok": true,
-   "listed": 106,
+   "listed": 103,
    "matched": 0,
    "error": null,
-   "seconds": 12.2,
+   "seconds": 12.5,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "ZF Lifetec",
@@ -224,9 +224,9 @@
    "listed": 1,
    "matched": 0,
    "error": null,
-   "seconds": 1.2,
+   "seconds": 1.1,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "KPMG",
@@ -236,9 +236,9 @@
    "listed": 13,
    "matched": 0,
    "error": null,
-   "seconds": 1.7,
+   "seconds": 1.5,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "KPMG",
@@ -248,9 +248,9 @@
    "listed": 0,
    "matched": 0,
    "error": null,
-   "seconds": 2.4,
+   "seconds": 2.3,
    "allow_empty": true,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "KPMG",
@@ -262,7 +262,7 @@
    "error": null,
    "seconds": 1.8,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "KPMG",
@@ -272,9 +272,9 @@
    "listed": 355,
    "matched": 1,
    "error": null,
-   "seconds": 3.6,
+   "seconds": 3.5,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "KPMG",
@@ -284,9 +284,9 @@
    "listed": 4,
    "matched": 0,
    "error": null,
-   "seconds": 2.4,
+   "seconds": 2.3,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "DSV",
@@ -296,9 +296,9 @@
    "listed": 33,
    "matched": 0,
    "error": null,
-   "seconds": 5.4,
+   "seconds": 7.8,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "Coloplast",
@@ -308,33 +308,33 @@
    "listed": 244,
    "matched": 0,
    "error": null,
-   "seconds": 11.4,
+   "seconds": 11.3,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "Givaudan",
    "label": null,
    "type": "phenom",
    "ok": true,
-   "listed": 326,
+   "listed": 325,
    "matched": 0,
    "error": null,
-   "seconds": 34.5,
+   "seconds": 34.3,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "Swiss Re",
    "label": null,
    "type": "successfactors",
    "ok": true,
-   "listed": 186,
+   "listed": 184,
    "matched": 0,
    "error": null,
    "seconds": 9.4,
    "allow_empty": false,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "company": "Munich Re",
@@ -346,7 +346,7 @@
    "error": null,
    "seconds": 2.3,
    "allow_empty": true,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   }
  ],
  "not_covered": [
