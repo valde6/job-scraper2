@@ -8,16 +8,16 @@ ok   Nordea [nordea]  listed=5 matched=0
 ok   Søstrene Grene [successfactors]  listed=0 matched=0
 ok   Bygma [successfactors]  listed=10 matched=0
 ok   Bertelsmann [successfactors]  listed=46 matched=0
-ok   Ricoh Europe [phenom]  listed=104 matched=0
+ok   Ricoh Europe [phenom]  listed=101 matched=0
 ok   ZF Lifetec [strapi_zf]  listed=1 matched=0
 ok   KPMG Danmark [hrmanager]  listed=13 matched=0
 ok   KPMG Finland [oracle]  listed=0 matched=0
 ok   KPMG Sverige [jobylon]  listed=6 matched=0
 ok   KPMG Tyskland [successfactors]  listed=355 matched=1
 ok   KPMG UK [successfactors]  listed=4 matched=0
-ok   DSV [successfactors]  listed=31 matched=0
-ok   Coloplast [successfactors]  listed=235 matched=0
-ok   Givaudan [phenom]  listed=325 matched=0
+ok   DSV [successfactors]  listed=33 matched=0
+ok   Coloplast [successfactors]  listed=234 matched=0
+ok   Givaudan [phenom]  listed=324 matched=0
 ok   Swiss Re [successfactors]  listed=170 matched=0
 ok   Munich Re [radancy_sitemap]  listed=1 matched=1
 ikke dækket  KPMG – Schweiz (jobs.kpmg.ch): robots.txt forbyder al automatisk adgang (User-agent * / Disallow /)
