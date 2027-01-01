@@ -3,11 +3,6 @@
  "sources": {
   "Ambu": [
    {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 174
-   },
-   {
     "date": "2026-12-19",
     "ok": true,
     "listed": 176
@@ -71,14 +66,14 @@
     "date": "2026-12-31",
     "ok": true,
     "listed": 165
+   },
+   {
+    "date": "2027-01-01",
+    "ok": true,
+    "listed": 165
    }
   ],
   "Lundbeck": [
-   {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 10
-   },
    {
     "date": "2026-12-19",
     "ok": true,
@@ -141,17 +136,17 @@
    },
    {
     "date": "2026-12-31",
+    "ok": true,
+    "listed": 12
+   },
+   {
+    "date": "2027-01-01",
     "ok": true,
     "listed": 12
    }
   ],
   "Novo Nordisk": [
    {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 1
-   },
-   {
     "date": "2026-12-19",
     "ok": true,
     "listed": 2
@@ -213,17 +208,17 @@
    },
    {
     "date": "2026-12-31",
+    "ok": true,
+    "listed": 2
+   },
+   {
+    "date": "2027-01-01",
     "ok": true,
     "listed": 2
    }
   ],
   "Wärtsilä": [
    {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 2
-   },
-   {
     "date": "2026-12-19",
     "ok": true,
     "listed": 2
@@ -287,14 +282,14 @@
     "date": "2026-12-31",
     "ok": true,
     "listed": 10
+   },
+   {
+    "date": "2027-01-01",
+    "ok": true,
+    "listed": 10
    }
   ],
   "Demant": [
-   {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 8
-   },
    {
     "date": "2026-12-19",
     "ok": true,
@@ -357,17 +352,17 @@
    },
    {
     "date": "2026-12-31",
+    "ok": true,
+    "listed": 7
+   },
+   {
+    "date": "2027-01-01",
     "ok": true,
     "listed": 7
    }
   ],
   "Ericsson": [
    {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 2
-   },
-   {
     "date": "2026-12-19",
     "ok": true,
     "listed": 3
@@ -431,15 +426,15 @@
     "date": "2026-12-31",
     "ok": true,
     "listed": 2
+   },
+   {
+    "date": "2027-01-01",
+    "ok": true,
+    "listed": 1
    }
   ],
   "Nordea": [
    {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 5
-   },
-   {
     "date": "2026-12-19",
     "ok": true,
     "listed": 5
@@ -503,15 +498,15 @@
     "date": "2026-12-31",
     "ok": true,
     "listed": 5
+   },
+   {
+    "date": "2027-01-01",
+    "ok": true,
+    "listed": 4
    }
   ],
   "Søstrene Grene": [
    {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 0
-   },
-   {
     "date": "2026-12-19",
     "ok": true,
     "listed": 0
@@ -573,17 +568,17 @@
    },
    {
     "date": "2026-12-31",
+    "ok": true,
+    "listed": 0
+   },
+   {
+    "date": "2027-01-01",
     "ok": true,
     "listed": 0
    }
   ],
   "Bygma": [
    {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 10
-   },
-   {
     "date": "2026-12-19",
     "ok": true,
     "listed": 10
@@ -645,17 +640,17 @@
    },
    {
     "date": "2026-12-31",
+    "ok": true,
+    "listed": 10
+   },
+   {
+    "date": "2027-01-01",
     "ok": true,
     "listed": 10
    }
   ],
   "Bertelsmann": [
    {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 47
-   },
-   {
     "date": "2026-12-19",
     "ok": true,
     "listed": 47
@@ -719,14 +714,14 @@
     "date": "2026-12-31",
     "ok": true,
     "listed": 46
+   },
+   {
+    "date": "2027-01-01",
+    "ok": true,
+    "listed": 46
    }
   ],
   "Ricoh Europe": [
-   {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 106
-   },
    {
     "date": "2026-12-19",
     "ok": true,
@@ -791,14 +786,14 @@
     "date": "2026-12-31",
     "ok": true,
     "listed": 101
+   },
+   {
+    "date": "2027-01-01",
+    "ok": true,
+    "listed": 87
    }
   ],
   "ZF Lifetec": [
-   {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 1
-   },
    {
     "date": "2026-12-19",
     "ok": true,
@@ -861,17 +856,17 @@
    },
    {
     "date": "2026-12-31",
+    "ok": true,
+    "listed": 1
+   },
+   {
+    "date": "2027-01-01",
     "ok": true,
     "listed": 1
    }
   ],
   "KPMG – Danmark": [
    {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 10
-   },
-   {
     "date": "2026-12-19",
     "ok": true,
     "listed": 10
@@ -935,15 +930,15 @@
     "date": "2026-12-31",
     "ok": true,
     "listed": 13
+   },
+   {
+    "date": "2027-01-01",
+    "ok": true,
+    "listed": 8
    }
   ],
   "KPMG – Finland": [
    {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 0
-   },
-   {
     "date": "2026-12-19",
     "ok": true,
     "listed": 0
@@ -1005,17 +1000,17 @@
    },
    {
     "date": "2026-12-31",
+    "ok": true,
+    "listed": 0
+   },
+   {
+    "date": "2027-01-01",
     "ok": true,
     "listed": 0
    }
   ],
   "KPMG – Sverige": [
    {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 7
-   },
-   {
     "date": "2026-12-19",
     "ok": true,
     "listed": 6
@@ -1077,17 +1072,17 @@
    },
    {
     "date": "2026-12-31",
+    "ok": true,
+    "listed": 6
+   },
+   {
+    "date": "2027-01-01",
     "ok": true,
     "listed": 6
    }
   ],
   "KPMG – Tyskland": [
    {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 356
-   },
-   {
     "date": "2026-12-19",
     "ok": true,
     "listed": 363
@@ -1149,17 +1144,17 @@
    },
    {
     "date": "2026-12-31",
+    "ok": true,
+    "listed": 355
+   },
+   {
+    "date": "2027-01-01",
     "ok": true,
     "listed": 355
    }
   ],
   "KPMG – UK": [
    {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 4
-   },
-   {
     "date": "2026-12-19",
     "ok": true,
     "listed": 4
@@ -1223,14 +1218,14 @@
     "date": "2026-12-31",
     "ok": true,
     "listed": 4
+   },
+   {
+    "date": "2027-01-01",
+    "ok": true,
+    "listed": 4
    }
   ],
   "DSV": [
-   {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 34
-   },
    {
     "date": "2026-12-19",
     "ok": true,
@@ -1295,14 +1290,14 @@
     "date": "2026-12-31",
     "ok": true,
     "listed": 32
+   },
+   {
+    "date": "2027-01-01",
+    "ok": true,
+    "listed": 32
    }
   ],
   "Coloplast": [
-   {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 245
-   },
    {
     "date": "2026-12-19",
     "ok": true,
@@ -1367,14 +1362,14 @@
     "date": "2026-12-31",
     "ok": true,
     "listed": 232
+   },
+   {
+    "date": "2027-01-01",
+    "ok": true,
+    "listed": 210
    }
   ],
   "Givaudan": [
-   {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 323
-   },
    {
     "date": "2026-12-19",
     "ok": true,
@@ -1439,14 +1434,14 @@
     "date": "2026-12-31",
     "ok": true,
     "listed": 323
+   },
+   {
+    "date": "2027-01-01",
+    "ok": true,
+    "listed": 320
    }
   ],
   "Swiss Re": [
-   {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 196
-   },
    {
     "date": "2026-12-19",
     "ok": true,
@@ -1511,14 +1506,14 @@
     "date": "2026-12-31",
     "ok": true,
     "listed": 174
+   },
+   {
+    "date": "2027-01-01",
+    "ok": true,
+    "listed": 174
    }
   ],
   "Munich Re": [
-   {
-    "date": "2026-12-18",
-    "ok": true,
-    "listed": 0
-   },
    {
     "date": "2026-12-19",
     "ok": true,
@@ -1581,6 +1576,11 @@
    },
    {
     "date": "2026-12-31",
+    "ok": true,
+    "listed": 1
+   },
+   {
+    "date": "2027-01-01",
     "ok": true,
     "listed": 1
    }
